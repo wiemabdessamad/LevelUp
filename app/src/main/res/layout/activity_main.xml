@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/level_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="26dp">
+
+        <!-- LOGO -->
+        <TextView
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:layout_marginTop="45dp"
+            android:background="@drawable/bg_logo"
+            android:gravity="center"
+            android:text="✦"
+            android:textColor="@color/level_gold"
+            android:textSize="46sp"
+            android:fontFamily="sans-serif-black"/>
+
+        <!-- APP NAME -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="LEVELUP"
+            android:textColor="@color/level_white"
+            android:textSize="32sp"
+            android:letterSpacing="0.12"
+            android:fontFamily="sans-serif-black"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:text="BUILD HABITS. LEVEL UP YOUR LIFE."
+            android:textColor="@color/level_purple"
+            android:textSize="11sp"
+            android:letterSpacing="0.08"/>
+
+        <!-- WELCOME -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:text="Welcome back!"
+            android:textColor="@color/level_white"
+            android:textSize="26sp"
+            android:fontFamily="sans-serif-medium"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:text="Your next level starts here."
+            android:textColor="@color/level_grey"
+            android:textSize="14sp"/>
+
+        <!-- EMAIL -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="EMAIL ADDRESS"
+            android:textColor="@color/level_grey"
+            android:textSize="12sp"
+            android:layout_marginBottom="9dp"/>
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="17dp"
+            android:paddingEnd="17dp"
+            android:hint="Enter your email"
+            android:textColor="@color/level_white"
+            android:textColorHint="#8E849C"
+            android:textSize="14sp"
+            android:inputType="textEmailAddress"
+            android:imeOptions="actionNext"
+            android:singleLine="true"/>
+
+        <!-- PASSWORD -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="9dp"
+            android:text="PASSWORD"
+            android:textColor="@color/level_grey"
+            android:textSize="12sp"/>
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="17dp"
+            android:paddingEnd="17dp"
+            android:hint="Enter your password"
+            android:textColor="@color/level_white"
+            android:textColorHint="#8E849C"
+            android:textSize="14sp"
+            android:inputType="textPassword"
+            android:imeOptions="actionDone"
+            android:singleLine="true"/>
+
+        <!-- LOGIN BUTTON -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/bg_gradient"
+            android:text="LOGIN"
+            android:textColor="@color/level_white"
+            android:textSize="15sp"
+            android:fontFamily="sans-serif-black"
+            android:letterSpacing="0.08"
+            android:stateListAnimator="@null"/>
+
+        <!-- REGISTER LINK -->
+        <TextView
+            android:id="@+id/tvRegister"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="17dp"
+            android:padding="8dp"
+            android:text="Don't have an account?  Sign up"
+            android:textColor="@color/level_grey"
+            android:textSize="13sp"/>
+
+        <!-- FOOTER -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="42dp"
+            android:layout_marginBottom="20dp"
+            android:text="YOUR JOURNEY. YOUR RULES."
+            android:textColor="#766B83"
+            android:textSize="10sp"
+            android:letterSpacing="0.12"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="level_background">#171321</color>
+    <color name="level_card">#241B35</color>
+    <color name="level_burgundy">#8B315E</color>
+    <color name="level_purple">#A879FF</color>
+    <color name="level_gold">#F4C95D</color>
+    <color name="level_white">#FFFFFF</color>
+    <color name="level_grey">#A4A0B0</color>
+    <color name="level_success">#36C98F</color>
+</resources>

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/level_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="26dp">
+
+        <TextView
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/bg_logo"
+            android:gravity="center"
+            android:text="✦"
+            android:textColor="@color/level_gold"
+            android:textSize="38sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="LEVELUP"
+            android:textColor="@color/level_white"
+            android:textSize="30sp"
+            android:fontFamily="sans-serif-black"
+            android:letterSpacing="0.12"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="35dp"
+            android:text="Create your account"
+            android:textColor="@color/level_white"
+            android:textSize="25sp"
+            android:fontFamily="sans-serif-medium"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="25dp"
+            android:text="Start your journey and become a better you."
+            android:textColor="@color/level_grey"
+            android:textSize="13sp"/>
+
+        <!-- FULL NAME -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FULL NAME"
+            android:textColor="@color/level_grey"
+            android:textSize="12sp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:hint="Enter your full name"
+            android:textColor="@color/level_white"
+            android:textColorHint="#8E849C"
+            android:textSize="14sp"
+            android:inputType="textPersonName|textCapWords"
+            android:maxLength="30"
+            android:imeOptions="actionNext"
+            android:singleLine="true"/>
+
+        <!-- EMAIL -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="8dp"
+            android:text="EMAIL ADDRESS"
+            android:textColor="@color/level_grey"
+            android:textSize="12sp"/>
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:hint="Enter your email"
+            android:textColor="@color/level_white"
+            android:textColorHint="#8E849C"
+            android:textSize="14sp"
+            android:inputType="textEmailAddress"
+            android:imeOptions="actionNext"
+            android:singleLine="true"/>
+
+        <!-- PASSWORD -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="8dp"
+            android:text="PASSWORD"
+            android:textColor="@color/level_grey"
+            android:textSize="12sp"/>
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:hint="Create a password"
+            android:textColor="@color/level_white"
+            android:textColorHint="#8E849C"
+            android:textSize="14sp"
+            android:inputType="textPassword"
+            android:imeOptions="actionNext"
+            android:singleLine="true"/>
+
+        <!-- CONFIRM PASSWORD -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="8dp"
+            android:text="CONFIRM PASSWORD"
+            android:textColor="@color/level_grey"
+            android:textSize="12sp"/>
+
+        <EditText
+            android:id="@+id/etConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:hint="Confirm your password"
+            android:textColor="@color/level_white"
+            android:textColorHint="#8E849C"
+            android:textSize="14sp"
+            android:inputType="textPassword"
+            android:imeOptions="actionDone"
+            android:singleLine="true"/>
+
+        <!-- REGISTER BUTTON -->
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/bg_gradient"
+            android:text="CREATE ACCOUNT"
+            android:textColor="@color/level_white"
+            android:textSize="14sp"
+            android:fontFamily="sans-serif-black"
+            android:stateListAnimator="@null"/>
+
+        <!-- LOGIN LINK -->
+        <TextView
+            android:id="@+id/tvLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="25dp"
+            android:padding="8dp"
+            android:text="Already have an account?  Login"
+            android:textColor="@color/level_grey"
+            android:textSize="13sp"/>
+
+    </LinearLayout>
+</ScrollView>
